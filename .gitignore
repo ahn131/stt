@@ -1,0 +1,7 @@
+videos/
+ffmpeg-release-essentials.zip
+ffmpeg-8.1.1-essentials_build/
+temp_*.wav
+__pycache__/
+*.pyc
+results/
